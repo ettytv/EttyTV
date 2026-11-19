@@ -1,0 +1,2187 @@
+#EXTM3U
+#EXTINF:-1 group-title="Общие",Первый Канал
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/1/hls/pl.m3u8
+#EXTINF:-1 group-title="Общие",Первый Канал Европа
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/28744/hls/pl.m3u8
+#EXTINF:-1 group-title="Общие",Россия 1
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/2/hls/pl.m3u8
+#EXTINF:-1 group-title="Общие",РТР-Планета
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/48/hls/pl.m3u8
+#EXTINF:-1 group-title="Общие",НТВ
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/3/hls/pl.m3u8
+#EXTINF:-1 group-title="Общие",НТВ Мир
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/30275/hls/pl.m3u8
+#EXTINF:-1 group-title="Общие",ТНТ
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/16/hls/pl.m3u8
+#EXTINF:-1 group-title="Общие",СТС
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/12/hls/pl.m3u8
+#EXTINF:-1 group-title="Общие",РЕН ТВ
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/14/hls/pl.m3u8
+#EXTINF:-1 group-title="Общие",Пятый канал
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/7/hls/pl.m3u8
+#EXTINF:-1 group-title="Общие",Домашний
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/19/hls/pl.m3u8
+#EXTINF:-1 group-title="Общие",ТВЦ
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/10/hls/pl.m3u8
+#EXTINF:-1 group-title="Общие",Пятница
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/53/hls/pl.m3u8
+#EXTINF:-1 group-title="Общие",Звезда
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/15/hls/pl.m3u8
+#EXTINF:-1 group-title="Общие",Звезда Плюс
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/59301/hls/pl.m3u8
+#EXTINF:-1 group-title="Общие",ТВ-3
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/11/hls/pl.m3u8
+#EXTINF:-1 group-title="Общие",МИР
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/46/hls/pl.m3u8
+#EXTINF:-1 group-title="Общие",Россия К
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/4/hls/pl.m3u8
+#EXTINF:-1 group-title="Общие",ОТР
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/906/hls/pl.m3u8
+#EXTINF:-1 group-title="Общие",RTVI
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/124/hls/pl.m3u8
+#EXTINF:-1 group-title="Общие",Санкт Петербург
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/63682/hls/pl.m3u8
+#EXTINF:-1 group-title="Общие",Первый Канал HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/602/hls/pl.m3u8
+#EXTINF:-1 group-title="Общие",Первый Канал FHD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/35985/hls/pl.m3u8
+#EXTINF:-1 group-title="Общие",Россия 1 HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/604/hls/pl.m3u8
+#EXTINF:-1 group-title="Общие",Россия 1 FHD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/37562/hls/pl.m3u8
+#EXTINF:-1 group-title="Общие",НТВ HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/605/hls/pl.m3u8
+#EXTINF:-1 group-title="Общие",НТВ FHD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/49336/hls/pl.m3u8
+#EXTINF:-1 group-title="Общие",ТНТ HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/606/hls/pl.m3u8
+#EXTINF:-1 group-title="Общие",ТНТ FHD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/27934/hls/pl.m3u8
+#EXTINF:-1 group-title="Общие",СТС HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/62288/hls/pl.m3u8
+#EXTINF:-1 group-title="Общие",СТС FHD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/52934/hls/pl.m3u8
+#EXTINF:-1 group-title="Общие",РЕН ТВ HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/28371/hls/pl.m3u8
+#EXTINF:-1 group-title="Общие",РЕН ТВ FHD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/125/hls/pl.m3u8
+#EXTINF:-1 group-title="Общие",Домашний HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/37549/hls/pl.m3u8
+#EXTINF:-1 group-title="Общие",Домашний FHD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/29830/hls/pl.m3u8
+#EXTINF:-1 group-title="Общие",ТВЦ HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/31983/hls/pl.m3u8
+#EXTINF:-1 group-title="Общие",ТВЦ FHD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/38572/hls/pl.m3u8
+#EXTINF:-1 group-title="Общие",Пятница HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/26351/hls/pl.m3u8
+#EXTINF:-1 group-title="Общие",Пятница FHD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/19318/hls/pl.m3u8
+#EXTINF:-1 group-title="Общие",Звезда HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/53892/hls/pl.m3u8
+#EXTINF:-1 group-title="Общие",Звезда FHD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/34261/hls/pl.m3u8
+#EXTINF:-1 group-title="Общие",Звeздa Плюc HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/53287/hls/pl.m3u8
+#EXTINF:-1 group-title="Общие",ТВ-3 HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/31726/hls/pl.m3u8
+#EXTINF:-1 group-title="Общие",ТВ-3 FHD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/22285/hls/pl.m3u8
+#EXTINF:-1 group-title="Общие",Россия Культура HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/49433/hls/pl.m3u8
+#EXTINF:-1 group-title="Общие",ОТР HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/33721/hls/pl.m3u8
+#EXTINF:-1 group-title="Общие",Большой Эфир
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/47720/hls/pl.m3u8
+#EXTINF:-1 group-title="Общие",Первый Канал (+4)
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/95082/hls/pl.m3u8
+#EXTINF:-1 group-title="Общие",Первый Канал (+6)
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/53846/hls/pl.m3u8
+#EXTINF:-1 group-title="Общие",Первый Канал (+4) FHD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/64532/hls/pl.m3u8
+#EXTINF:-1 group-title="Общие",Россия 1 (+4)
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/65723/hls/pl.m3u8
+#EXTINF:-1 group-title="Общие",Россия 1 (+6)
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/36942/hls/pl.m3u8
+#EXTINF:-1 group-title="Общие",НТВ (+4)
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/86461/hls/pl.m3u8
+#EXTINF:-1 group-title="Общие",НТВ (+7)
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/48372/hls/pl.m3u8
+#EXTINF:-1 group-title="Общие",ТНТ (+4)
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/69337/hls/pl.m3u8
+#EXTINF:-1 group-title="Общие",ТНТ (+7)
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/37462/hls/pl.m3u8
+#EXTINF:-1 group-title="Общие",СТС (+4)
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/21498/hls/pl.m3u8
+#EXTINF:-1 group-title="Общие",СТС (+7)
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/25739/hls/pl.m3u8
+#EXTINF:-1 group-title="Общие",РЕН ТВ (+4)
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/34820/hls/pl.m3u8
+#EXTINF:-1 group-title="Общие",Пятый канал (+4)
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/39945/hls/pl.m3u8
+#EXTINF:-1 group-title="Общие",Домашний (+4)
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/29573/hls/pl.m3u8
+#EXTINF:-1 group-title="Общие",ТВЦ (+4)
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/45263/hls/pl.m3u8
+#EXTINF:-1 group-title="Общие",Пятница! (+6)
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/17259/hls/pl.m3u8
+#EXTINF:-1 group-title="Общие",ТВ-3 (+4)
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/36205/hls/pl.m3u8
+#EXTINF:-1 group-title="Общие",Звезда +4
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/54900/hls/pl.m3u8
+#EXTINF:-1 group-title="Общие",Мир (+7)
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/31027/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Дом кино
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/65/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Дом Кино Премиум HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/127/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Кинопремьера
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/600/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Кинохит
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/49/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Киносемья
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/69/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Киномикс
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/97/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Мужское кино
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/11167/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Киносвидание
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/118/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Наше новое кино
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/63/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Родное кино
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/64/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Кинокомедия
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/25492/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Индийское кино
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/84/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Индия
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/28942/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Киносерия
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/36520/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Киноужас
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/36858/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Amedia 1
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/70/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Amedia 2
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/25386/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Amedia Hit
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/54/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Amedia Premium HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/601/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Viju TV1000
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/1471/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Viju TV1000 Action
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/1472/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Viju TV1000 Русское
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/1473/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Viju TV1000 Новелла
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/38629/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Viju+ Premiere HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/2003/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Viju+ Megahit HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/2002/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Viju+ Comedy HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/2001/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Viju+ Serial HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/76679/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Viasat Kino
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/74228/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Viasat Kino Action
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/76362/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Viasat Kino Comedy
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/76332/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Viasat World Kino
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/54329/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Viasat Serial
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/72094/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",GO3 Film HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/95174/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",DUO3 HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/47231/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",DUO6 HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/53832/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",DUO5 LV/LT
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/87383/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Канал 7 HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/19987/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Кино 7 HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/84992/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",FilmZone HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/19510/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",FilmZone+ HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/19521/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",EPIC Drama HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/44864/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",FX HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/52276/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",FX Life HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/26384/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",RED
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/12760/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",RED HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/48273/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Black
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/112/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Sci-Fi
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/111/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Hollywood
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/35439/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Hollywood HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/48359/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Кино ТВ
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/14210/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Кино ТВ HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/63972/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Cinema
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/20/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Cinema HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/47662/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Наше любимое кино
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/34283/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Мир сериала
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/42/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Русский Роман
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/91/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Русский детектив
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/66/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Русский бестселлер
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/120/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Русская комедия
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/11093/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Русский иллюзион
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/98/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Иллюзион +
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/88/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Filmbox
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/81943/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",FilmBox ArtHouse
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/63431/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",НТВ Хит
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/11088/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",НТВ Сериал
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/11087/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",НТВ Право
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/35217/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Еврокино
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/31738/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Дорама
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/11083/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Феникс + Кино
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/67781/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",ТВ 21
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/13/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Время далекое и близкое
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/54938/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Киноман
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/21653/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",AMC
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/29428/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",FilmUA Drama CEE
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/37639/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",FilmUA Drama UA
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/54801/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Shot TV
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/84903/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",FlixShip
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/53645/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",НСТ
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/93594/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Timeless Dizi Channel
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/61772/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",ULTRAHD CINEMA HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/27152/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",ULTRAHD CINEMA UHD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/33994/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Кино UHD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/44332/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Кинохит HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/28469/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Киносемья HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/58257/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Киномикс HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/42846/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Киносвидание HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/42717/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Мужское Кино HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/45342/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Наше Новое Кино HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/31650/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Кинокомедия HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/48332/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Киносерия HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/27639/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Киноужас HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/34752/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Страшное HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/51061/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",НТВ Сериал HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/33619/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",НТВ Хит HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/68225/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Viju TV1000 HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/46287/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Viju TV1000 Action HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/28397/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Viju TV1000 Русское HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/57294/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Премиальное HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/1660/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Остросюжетное HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/1661/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Шокирующее HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/1666/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Комедийное HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/1667/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Наше Крутое HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/1664/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Душевное HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/1662/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Блокбастер HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/61727/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Наше мужское HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/32951/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Кинопоказ HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/17543/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Наш Кинопоказ HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/27483/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Камеди HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/35481/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Про Любовь
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/32849/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Хит HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/46927/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Любимое HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/31421/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Романтичное HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/39446/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Лавстори HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/71054/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Kion Хит
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/48742/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Победа
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/88762/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Победа! HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/36994/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",День Победы HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/19515/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Патриот
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/42931/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Bolt RU
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/74630/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Bolt UA
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/27303/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Мосфильм. Золотая коллекция
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/19640/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Советская Кинокласика HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/83621/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Comedy Central
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/32984/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Bollywood HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/11052/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Русский роман HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/27947/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Star Cinema
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/63879/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Star Family
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/78290/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Trash HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/33428/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Plan_B
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/53962/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Start World
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/48391/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Start Air
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/61094/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Еврокино HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/27553/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Русский иллюзион HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/34074/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Иллюзион+ HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/61052/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",FilmUA Drama HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/39038/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",VHS-ka HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/43992/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",FAN
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/37475/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Kinoliving HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/61884/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Кинеко HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/27630/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Сапфир HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/39194/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Scream
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/33882/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Частный детектив
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/97234/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",KinoJam 1
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/34725/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",KinoJam 2
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/27593/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",DetectiveJam
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/54332/hls/pl.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",FamilyJam
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/39003/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",Eurosport 1
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/22/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",Eurosport 2
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/58/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",Eurosport 1 HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/49935/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",Eurosport 2 HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/32273/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",Матч! HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/5/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",Матч! FHD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/45327/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",Матч! Арена HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/21/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",Матч! Арена FHD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/63425/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",Матч! Игра HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/47/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",Матч! Игра FHD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/36548/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",Матч! Премьер HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/58793/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",Матч! Премьер FHD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/26385/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",Матч! Страна
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/32/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",Матч! Страна HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/26338/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",Матч! Боец
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/60/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",Матч! Боец HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/54482/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",Матч! Планета
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/34117/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",Старт
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/48630/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",Старт Триумф
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/62319/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",КХЛ
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/36/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",КХЛ HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/49899/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",КХЛ Prime
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/1663/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",Хоккей HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/57364/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",Матч! Футбол 1 HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/52846/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",Матч! Футбол 1 FHD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/44628/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",Матч! Футбол 2 HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/35647/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",Матч! Футбол 2 FHD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/61663/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",Матч! Футбол 3 HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/48756/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",Матч! Футбол 3 FHD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/38742/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",Футбол
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/54987/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",Setanta Sports 1
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/45141/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",Setanta Sports 2
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/63626/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",Setanta Sports Ukraine
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/63945/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",Setanta Sports Ukraine +
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/30727/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",Setanta Sport Premium UA (TEST)
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/82731/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",Setanta Sports 1 Baltic
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/62005/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",Setanta Sports 2 Baltic
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/38208/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",Setanta Sport Moldova
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/63395/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",Setanta Sport Qazaqstan
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/29837/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",QSport International HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/56339/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",QSport League HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/63340/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",Qazsport HD (KZ)
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/62264/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",QSport Arena HD (KZ)
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/43998/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",CBC Sport (AZ)
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/78261/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",Idman Sport (AZ)
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/41948/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",Бокс ТВ
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/11092/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",Удар ТВ HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/84449/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",MMA TV
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/86324/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",Точка отрыва
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/38827/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",FightBox HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/84249/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",Prime Fight
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/27534/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",Спорт HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/63742/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",Мяч HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/37738/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",Мир Баскетбола
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/72876/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",Волейбол ТВ
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/61749/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",NBA TV
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/58732/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",NHL HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/53037/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",Vinter Sport
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/27941/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",CourSide 1891 TV
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/62132/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",Viju+ Sport HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/52938/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",HD REX
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/1657/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",Авто плюс
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/56/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",Super Tennis
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/14942/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",Extreme Sports
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/901/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",Конный мир
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/53423/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",Окко Спорт
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/73732/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",Окко Футбол
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/63048/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",Sport 1 UA
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/74904/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",Sport 2 UA
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/81695/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",Sport 3 UA
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/33885/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",Sport 4 UA
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/41885/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",Xsport
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/18009/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",Xsport+
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/61381/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",Суспільне Спорт
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/52093/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",Динамо Киев
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/22981/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",UPL
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/98220/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",GO3 Sport 1 HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/43626/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",GO3 Sport 2 HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/25983/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",GO3 Sport 3 HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/53297/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",GO3 Sport 4 HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/58497/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",GO3 Sport Open HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/63984/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",Extra Event 1
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/97185/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",Extra Event 2
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/98351/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",Extra Event 3
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/93728/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",Extra Event 4
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/94628/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",Extra Event 5
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/95372/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",Extra Event 6
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/96442/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",Extra Event 7
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/99538/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",Extra Event 8
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/96235/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",Extra Event 9
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/93694/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",Extra Event 10
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/93228/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",Extra Event 11
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/93117/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",Extra Event 12
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/93855/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",Extra Event 13
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/93762/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",Extra Event 14
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/93332/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",Extra Event LKL 1
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/94772/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",Extra Event LKL 2
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/94339/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",Extra Event LKL 3
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/94663/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",Best4Sport
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/21537/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",Best4Sport 2 HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/25735/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",Sport1 LT HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/76911/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",Sport 1 LT FHD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/19570/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",VIP Sport 1
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/83459/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",VIP Sport 2
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/84284/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",VIP Sport 3
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/86169/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",VIP Sport 4
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/89263/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",VIP Sport 5
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/87263/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",VIP Sport 6
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/93628/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",VIP Sport 7
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/81638/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",VIP Sport 8
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/73782/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",VIP Sport 9
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/84718/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",VIP Sport 10
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/93174/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",VIP Sport 11
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/83853/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",VIP Sport 12
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/89471/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",VIP Sport 13
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/98106/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",VITAL Sport 1
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/96251/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",VITAL Sport 2
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/96227/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",VITAL Sport 3
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/99374/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",VITAL Sport 4
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/98478/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",VITAL Sport 5
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/85829/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",VITAL Sport 6
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/99367/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",PIMPLE Sport 1
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/94184/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",PIMPLE Sport 2
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/91692/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",PIMPLE Sport 3
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/92663/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",PIMPLE Sport 4
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/98362/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",PIMPLE Sport 5
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/94739/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",PIMPLE Sport 6
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/95465/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",FINT Sport 1
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/94273/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",FINT Sport 2
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/91736/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",FINT Sport 3
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/96639/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",FINT Sport 4
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/91647/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",Sport Live Event UA 1
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/92551/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",Sport Live Event UA 2
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/93619/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",Sport Live Event UA 3
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/91775/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",Sport Live Event UA 4
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/94517/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",Sport Live Event UA 5
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/96385/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",Sport Live Event UA 6
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/97352/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",Sport Live Event UA 7
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/97349/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",Sport Live Event UA 8
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/98349/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",Sport Live Event UA 9
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/99362/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",Sport Live Event UA 10
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/96309/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",Sport Live Event UA 11
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/98355/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",Sport Live Event UA 12
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/93957/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",Sport Live Event UA 13
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/94986/hls/pl.m3u8
+#EXTINF:-1 group-title="Спортивные",CineMan Фитнес
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/89237/hls/pl.m3u8
+#EXTINF:-1 group-title="Развлечения",Че!
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/8/hls/pl.m3u8
+#EXTINF:-1 group-title="Развлечения",СТС Love
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/17/hls/pl.m3u8
+#EXTINF:-1 group-title="Развлечения",Суббота!
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/11086/hls/pl.m3u8
+#EXTINF:-1 group-title="Развлечения",ТНТ4
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/37/hls/pl.m3u8
+#EXTINF:-1 group-title="Развлечения",Ю-ТВ
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/44/hls/pl.m3u8
+#EXTINF:-1 group-title="Развлечения",2x2
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/39/hls/pl.m3u8
+#EXTINF:-1 group-title="Развлечения",Мужской
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/33482/hls/pl.m3u8
+#EXTINF:-1 group-title="Развлечения",Сарафан
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/92/hls/pl.m3u8
+#EXTINF:-1 group-title="Развлечения",Анекдот ТВ
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/36392/hls/pl.m3u8
+#EXTINF:-1 group-title="Развлечения",КВН ТВ
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/11168/hls/pl.m3u8
+#EXTINF:-1 group-title="Развлечения",Еда
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/93/hls/pl.m3u8
+#EXTINF:-1 group-title="Развлечения",FoodTime HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/42090/hls/pl.m3u8
+#EXTINF:-1 group-title="Развлечения",Кухня ТВ
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/83/hls/pl.m3u8
+#EXTINF:-1 group-title="Развлечения",Food Network
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/32431/hls/pl.m3u8
+#EXTINF:-1 group-title="Развлечения",Бобер
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/126/hls/pl.m3u8
+#EXTINF:-1 group-title="Развлечения",НТВ Стиль
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/36494/hls/pl.m3u8
+#EXTINF:-1 group-title="Развлечения",Fashion HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/68441/hls/pl.m3u8
+#EXTINF:-1 group-title="Развлечения",Fashion 4K
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/55382/hls/pl.m3u8
+#EXTINF:-1 group-title="Развлечения",ТНТ4 HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/52945/hls/pl.m3u8
+#EXTINF:-1 group-title="Развлечения",Суббота HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/43562/hls/pl.m3u8
+#EXTINF:-1 group-title="Развлечения",E TV
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/43988/hls/pl.m3u8
+#EXTINF:-1 group-title="Развлечения",Танцуй
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/37456/hls/pl.m3u8
+#EXTINF:-1 group-title="Развлечения",Театр
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/36742/hls/pl.m3u8
+#EXTINF:-1 group-title="Развлечения",Ностальгия
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/64792/hls/pl.m3u8
+#EXTINF:-1 group-title="Развлечения",Just TV
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/33467/hls/pl.m3u8
+#EXTINF:-1 group-title="Развлечения",Москва Доверие
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/61993/hls/pl.m3u8
+#EXTINF:-1 group-title="Развлечения",Твое ТВ
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/38003/hls/pl.m3u8
+#EXTINF:-1 group-title="Развлечения",Твое ТВ Юмор
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/74629/hls/pl.m3u8
+#EXTINF:-1 group-title="Развлечения",First TV Кулинар
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/93517/hls/pl.m3u8
+#EXTINF:-1 group-title="Развлечения",First TV Давай выпьем
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/85523/hls/pl.m3u8
+#EXTINF:-1 group-title="Развлечения",First TV Show
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/82628/hls/pl.m3u8
+#EXTINF:-1 group-title="Музыкальные",1 Music HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/86275/hls/pl.m3u8
+#EXTINF:-1 group-title="Музыкальные",Europa Plus TV
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/86/hls/pl.m3u8
+#EXTINF:-1 group-title="Музыкальные",Музыка Первого
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/81/hls/pl.m3u8
+#EXTINF:-1 group-title="Музыкальные",ТНТ Music
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/79469/hls/pl.m3u8
+#EXTINF:-1 group-title="Музыкальные",Муз ТВ
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/45857/hls/pl.m3u8
+#EXTINF:-1 group-title="Музыкальные",RU TV
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/87/hls/pl.m3u8
+#EXTINF:-1 group-title="Музыкальные",Aiva HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/94490/hls/pl.m3u8
+#EXTINF:-1 group-title="Музыкальные",Жара
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/80708/hls/pl.m3u8
+#EXTINF:-1 group-title="Музыкальные",Bridge TV
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/94874/hls/pl.m3u8
+#EXTINF:-1 group-title="Музыкальные",Bridge TV Classic
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/23884/hls/pl.m3u8
+#EXTINF:-1 group-title="Музыкальные",Bridge TV Русский Хит
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/80544/hls/pl.m3u8
+#EXTINF:-1 group-title="Музыкальные",Bridge TV Deluxe
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/87173/hls/pl.m3u8
+#EXTINF:-1 group-title="Музыкальные",Bridge Hits
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/52987/hls/pl.m3u8
+#EXTINF:-1 group-title="Музыкальные",Bridge TV Шлягер
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/36729/hls/pl.m3u8
+#EXTINF:-1 group-title="Музыкальные",Bridge Фрэш
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/62994/hls/pl.m3u8
+#EXTINF:-1 group-title="Музыкальные",Bridge TV Rock
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/45328/hls/pl.m3u8
+#EXTINF:-1 group-title="Музыкальные",MTV Music
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/107/hls/pl.m3u8
+#EXTINF:-1 group-title="Музыкальные",MTV Hits
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/90315/hls/pl.m3u8
+#EXTINF:-1 group-title="Музыкальные",MTV Live HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/607/hls/pl.m3u8
+#EXTINF:-1 group-title="Музыкальные",MTV 00s
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/104/hls/pl.m3u8
+#EXTINF:-1 group-title="Музыкальные",MTV 80s
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/47872/hls/pl.m3u8
+#EXTINF:-1 group-title="Музыкальные",MTV 90s
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/59/hls/pl.m3u8
+#EXTINF:-1 group-title="Музыкальные",Club MTV
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/38926/hls/pl.m3u8
+#EXTINF:-1 group-title="Музыкальные",MCM Top
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/92413/hls/pl.m3u8
+#EXTINF:-1 group-title="Музыкальные",Russian MusicBox
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/32769/hls/pl.m3u8
+#EXTINF:-1 group-title="Музыкальные",MUSICBOX GOLD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/29481/hls/pl.m3u8
+#EXTINF:-1 group-title="Музыкальные",Шансон-ТВ
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/80/hls/pl.m3u8
+#EXTINF:-1 group-title="Музыкальные",Ля Минор. Мой музыкальный
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/29429/hls/pl.m3u8
+#EXTINF:-1 group-title="Музыкальные",Первый Музыкальный RU HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/31848/hls/pl.m3u8
+#EXTINF:-1 group-title="Музыкальные",Первый Музыкальный HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/48821/hls/pl.m3u8
+#EXTINF:-1 group-title="Музыкальные",EuropaPlus HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/48127/hls/pl.m3u8
+#EXTINF:-1 group-title="Музыкальные",RU.TV HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/30738/hls/pl.m3u8
+#EXTINF:-1 group-title="Музыкальные",EU Music
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/89226/hls/pl.m3u8
+#EXTINF:-1 group-title="Музыкальные",4ever music HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/40853/hls/pl.m3u8
+#EXTINF:-1 group-title="Музыкальные",Kronehit HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/51065/hls/pl.m3u8
+#EXTINF:-1 group-title="Музыкальные",Clubbing TV
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/54673/hls/pl.m3u8
+#EXTINF:-1 group-title="Музыкальные",Deluxe Music
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/69418/hls/pl.m3u8
+#EXTINF:-1 group-title="Музыкальные",Mezzo Live HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/11011/hls/pl.m3u8
+#EXTINF:-1 group-title="Музыкальные",Stingray Cmusic HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/92319/hls/pl.m3u8
+#EXTINF:-1 group-title="Музыкальные",Stingray iConcerts HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/52264/hls/pl.m3u8
+#EXTINF:-1 group-title="Музыкальные",Страна ФМ
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/62391/hls/pl.m3u8
+#EXTINF:-1 group-title="Музыкальные",360 TuneBox HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/62287/hls/pl.m3u8
+#EXTINF:-1 group-title="Музыкальные",E Channel
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/48447/hls/pl.m3u8
+#EXTINF:-1 group-title="Музыкальные",Восток ТВ
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/30957/hls/pl.m3u8
+#EXTINF:-1 group-title="Музыкальные",First TV Hard and Heavy
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/87723/hls/pl.m3u8
+#EXTINF:-1 group-title="Музыкальные",First TV Квартирник у Маргулиса
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/89235/hls/pl.m3u8
+#EXTINF:-1 group-title="Новостные",Россия 24
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/6/hls/pl.m3u8
+#EXTINF:-1 group-title="Новостные",Известия
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/92962/hls/pl.m3u8
+#EXTINF:-1 group-title="Новостные",РБК
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/38/hls/pl.m3u8
+#EXTINF:-1 group-title="Новостные",Москва 24
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/29572/hls/pl.m3u8
+#EXTINF:-1 group-title="Новостные",360 HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/61662/hls/pl.m3u8
+#EXTINF:-1 group-title="Новостные",360 Новости
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/77413/hls/pl.m3u8
+#EXTINF:-1 group-title="Новостные",Соловьев.Live
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/62883/hls/pl.m3u8
+#EXTINF:-1 group-title="Новостные",Евроновости
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/39112/hls/pl.m3u8
+#EXTINF:-1 group-title="Новостные",Настоящее время
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/41842/hls/pl.m3u8
+#EXTINF:-1 group-title="Новостные",Дождь
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/45/hls/pl.m3u8
+#EXTINF:-1 group-title="Новостные",OstWest
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/34652/hls/pl.m3u8
+#EXTINF:-1 group-title="Новостные",Мир 24
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/43298/hls/pl.m3u8
+#EXTINF:-1 group-title="Новостные",RTД
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/42085/hls/pl.m3u8
+#EXTINF:-1 group-title="Новостные",РБК HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/31984/hls/pl.m3u8
+#EXTINF:-1 group-title="Новостные",Euronews English
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/96/hls/pl.m3u8
+#EXTINF:-1 group-title="Новостные",CNN
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/108/hls/pl.m3u8
+#EXTINF:-1 group-title="Новостные",BBC World News
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/1014/hls/pl.m3u8
+#EXTINF:-1 group-title="Новостные",Bloomberg
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/53748/hls/pl.m3u8
+#EXTINF:-1 group-title="Новостные",News
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/38204/hls/pl.m3u8
+#EXTINF:-1 group-title="Новостные",CNBC
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/33298/hls/pl.m3u8
+#EXTINF:-1 group-title="Новостные",Fox News
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/78873/hls/pl.m3u8
+#EXTINF:-1 group-title="Новостные",France 24
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/43729/hls/pl.m3u8
+#EXTINF:-1 group-title="Новостные",Al Jazeera English
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/62985/hls/pl.m3u8
+#EXTINF:-1 group-title="Детские",Карусель
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/9/hls/pl.m3u8
+#EXTINF:-1 group-title="Детские",Солнце
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/26/hls/pl.m3u8
+#EXTINF:-1 group-title="Детские",Cartoon Network
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/30/hls/pl.m3u8
+#EXTINF:-1 group-title="Детские",Nickelodeon
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/31/hls/pl.m3u8
+#EXTINF:-1 group-title="Детские",Nickelodeon HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/43366/hls/pl.m3u8
+#EXTINF:-1 group-title="Детские",Nickelodeon Baltic
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/34772/hls/pl.m3u8
+#EXTINF:-1 group-title="Детские",Nicktoons
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/61346/hls/pl.m3u8
+#EXTINF:-1 group-title="Детские",Nicktoons HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/28721/hls/pl.m3u8
+#EXTINF:-1 group-title="Детские",Nick Jr.
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/43/hls/pl.m3u8
+#EXTINF:-1 group-title="Детские",Nick Jr. Baltic
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/72837/hls/pl.m3u8
+#EXTINF:-1 group-title="Детские",Cartoonito
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/94389/hls/pl.m3u8
+#EXTINF:-1 group-title="Детские",Disney Channel
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/38661/hls/pl.m3u8
+#EXTINF:-1 group-title="Детские",Disney Junior
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/49952/hls/pl.m3u8
+#EXTINF:-1 group-title="Детские",Tiji
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/77/hls/pl.m3u8
+#EXTINF:-1 group-title="Детские",Gulli Girl
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/78/hls/pl.m3u8
+#EXTINF:-1 group-title="Детские",JimJam
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/79/hls/pl.m3u8
+#EXTINF:-1 group-title="Детские",СТС Kids
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/76387/hls/pl.m3u8
+#EXTINF:-1 group-title="Детские",Ani
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/35285/hls/pl.m3u8
+#EXTINF:-1 group-title="Детские",Рыжий
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/54383/hls/pl.m3u8
+#EXTINF:-1 group-title="Детские",Супергерои
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/40091/hls/pl.m3u8
+#EXTINF:-1 group-title="Детские",Мульт
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/35/hls/pl.m3u8
+#EXTINF:-1 group-title="Детские",Мультиландия
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/603/hls/pl.m3u8
+#EXTINF:-1 group-title="Детские",Детский Мир
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/29984/hls/pl.m3u8
+#EXTINF:-1 group-title="Детские",В гостях у сказки
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/105/hls/pl.m3u8
+#EXTINF:-1 group-title="Детские",Мультимузыка
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/11089/hls/pl.m3u8
+#EXTINF:-1 group-title="Детские",Канал O!
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/48164/hls/pl.m3u8
+#EXTINF:-1 group-title="Детские",Капитан Фантастика
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/39876/hls/pl.m3u8
+#EXTINF:-1 group-title="Детские",Карусель HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/29985/hls/pl.m3u8
+#EXTINF:-1 group-title="Детские",Лева HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/42298/hls/pl.m3u8
+#EXTINF:-1 group-title="Детские",Чижик HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/52884/hls/pl.m3u8
+#EXTINF:-1 group-title="Детские",Тип Топ HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/45223/hls/pl.m3u8
+#EXTINF:-1 group-title="Детские",Cartoons 90
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/65342/hls/pl.m3u8
+#EXTINF:-1 group-title="Детские",Cartoons Short
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/33741/hls/pl.m3u8
+#EXTINF:-1 group-title="Детские",Cartoons Big
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/32851/hls/pl.m3u8
+#EXTINF:-1 group-title="Детские",CineMan Симпсоны
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/58845/hls/pl.m3u8
+#EXTINF:-1 group-title="Детские",Cineman Kids
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/47273/hls/pl.m3u8
+#EXTINF:-1 group-title="Детские",Fresh Kids
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/69464/hls/pl.m3u8
+#EXTINF:-1 group-title="Детские",BCU Kids HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/19020/hls/pl.m3u8
+#EXTINF:-1 group-title="Детские",BCU Kids+ HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/19042/hls/pl.m3u8
+#EXTINF:-1 group-title="Детские",BCU Multserial HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/19021/hls/pl.m3u8
+#EXTINF:-1 group-title="Детские",BCU Little HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/63441/hls/pl.m3u8
+#EXTINF:-1 group-title="Детские",BCU Kids 4K
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/22084/hls/pl.m3u8
+#EXTINF:-1 group-title="Познавательные",Animal Planet HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/32795/hls/pl.m3u8
+#EXTINF:-1 group-title="Познавательные",Discovery Channel HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/2005/hls/pl.m3u8
+#EXTINF:-1 group-title="Познавательные",Discovery Science HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/59942/hls/pl.m3u8
+#EXTINF:-1 group-title="Познавательные",DTX HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/27/hls/pl.m3u8
+#EXTINF:-1 group-title="Познавательные",Investigation Discovery HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/51073/hls/pl.m3u8
+#EXTINF:-1 group-title="Познавательные",TLC HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/38231/hls/pl.m3u8
+#EXTINF:-1 group-title="Познавательные",National Geographic HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/2007/hls/pl.m3u8
+#EXTINF:-1 group-title="Познавательные",Nat Geo Wild HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/2004/hls/pl.m3u8
+#EXTINF:-1 group-title="Познавательные",Travel channel
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/43872/hls/pl.m3u8
+#EXTINF:-1 group-title="Познавательные",Travel+Adventure
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/44662/hls/pl.m3u8
+#EXTINF:-1 group-title="Познавательные",History HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/45221/hls/pl.m3u8
+#EXTINF:-1 group-title="Познавательные",H2 HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/47392/hls/pl.m3u8
+#EXTINF:-1 group-title="Познавательные",HDL
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/37631/hls/pl.m3u8
+#EXTINF:-1 group-title="Познавательные",HGTV Home and Garden HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/48389/hls/pl.m3u8
+#EXTINF:-1 group-title="Познавательные",Auto Moto Sport HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/52286/hls/pl.m3u8
+#EXTINF:-1 group-title="Познавательные",Da Vinci
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/85/hls/pl.m3u8
+#EXTINF:-1 group-title="Познавательные",Viju+ Explore HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/63941/hls/pl.m3u8
+#EXTINF:-1 group-title="Познавательные",Viju History HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/37742/hls/pl.m3u8
+#EXTINF:-1 group-title="Познавательные",Viju Nature HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/61953/hls/pl.m3u8
+#EXTINF:-1 group-title="Познавательные",Viju+ Planet HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/620957/hls/pl.m3u8
+#EXTINF:-1 group-title="Познавательные",DocuBox HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/56228/hls/pl.m3u8
+#EXTINF:-1 group-title="Познавательные",В мире животных HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/1659/hls/pl.m3u8
+#EXTINF:-1 group-title="Познавательные",Приключения HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/1665/hls/pl.m3u8
+#EXTINF:-1 group-title="Познавательные",Космический HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/1669/hls/pl.m3u8
+#EXTINF:-1 group-title="Познавательные",Арсенал
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/53218/hls/pl.m3u8
+#EXTINF:-1 group-title="Познавательные",Поехали! HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/31962/hls/pl.m3u8
+#EXTINF:-1 group-title="Познавательные",Охота и Рыбалка
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/43737/hls/pl.m3u8
+#EXTINF:-1 group-title="Познавательные",Охотник и рыболов HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/1658/hls/pl.m3u8
+#EXTINF:-1 group-title="Познавательные",Дикий
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/34/hls/pl.m3u8
+#EXTINF:-1 group-title="Познавательные",Диалоги о рыбалке
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/18031/hls/pl.m3u8
+#EXTINF:-1 group-title="Познавательные",Дикая Рыбалка HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/18028/hls/pl.m3u8
+#EXTINF:-1 group-title="Познавательные",Дикая Охота HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/18027/hls/pl.m3u8
+#EXTINF:-1 group-title="Познавательные",Оружие
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/51062/hls/pl.m3u8
+#EXTINF:-1 group-title="Познавательные",Загородный
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/45729/hls/pl.m3u8
+#EXTINF:-1 group-title="Познавательные",Усадьба
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/123/hls/pl.m3u8
+#EXTINF:-1 group-title="Познавательные",Ретро
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/11215/hls/pl.m3u8
+#EXTINF:-1 group-title="Познавательные",Драйв
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/11204/hls/pl.m3u8
+#EXTINF:-1 group-title="Познавательные",Домашние животные
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/49841/hls/pl.m3u8
+#EXTINF:-1 group-title="Познавательные",Доктор
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/55/hls/pl.m3u8
+#EXTINF:-1 group-title="Познавательные",Моя Планета
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/90/hls/pl.m3u8
+#EXTINF:-1 group-title="Познавательные",Galaxy
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/18030/hls/pl.m3u8
+#EXTINF:-1 group-title="Познавательные",История
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/52/hls/pl.m3u8
+#EXTINF:-1 group-title="Познавательные",365 дней ТВ
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/51060/hls/pl.m3u8
+#EXTINF:-1 group-title="Познавательные",Top Secret
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/89/hls/pl.m3u8
+#EXTINF:-1 group-title="Познавательные",Наука 2.0
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/50/hls/pl.m3u8
+#EXTINF:-1 group-title="Познавательные",T24
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/82/hls/pl.m3u8
+#EXTINF:-1 group-title="Познавательные",Кто есть кто
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/49351/hls/pl.m3u8
+#EXTINF:-1 group-title="Познавательные",Вопросы и ответы
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/38457/hls/pl.m3u8
+#EXTINF:-1 group-title="Познавательные",Глазами Туриста
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/109/hls/pl.m3u8
+#EXTINF:-1 group-title="Познавательные",Большая Азия
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/25699/hls/pl.m3u8
+#EXTINF:-1 group-title="Познавательные",Моя стихия
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/32947/hls/pl.m3u8
+#EXTINF:-1 group-title="Познавательные",RTG
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/117/hls/pl.m3u8
+#EXTINF:-1 group-title="Познавательные",Живая планета
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/33/hls/pl.m3u8
+#EXTINF:-1 group-title="Познавательные",Живая природа HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/18029/hls/pl.m3u8
+#EXTINF:-1 group-title="Познавательные",Криминальное HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/37892/hls/pl.m3u8
+#EXTINF:-1 group-title="Познавательные",Terra HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/20947/hls/pl.m3u8
+#EXTINF:-1 group-title="Познавательные",Big Planet
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/39561/hls/pl.m3u8
+#EXTINF:-1 group-title="Познавательные",Curiosity Stream
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/39940/hls/pl.m3u8
+#EXTINF:-1 group-title="Познавательные",Love Nature HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/73992/hls/pl.m3u8
+#EXTINF:-1 group-title="Познавательные",Живи
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/72993/hls/pl.m3u8
+#EXTINF:-1 group-title="Познавательные",Cineman AirCrash
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/59231/hls/pl.m3u8
+#EXTINF:-1 group-title="Познавательные",First TV Docu
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/72007/hls/pl.m3u8
+#EXTINF:-1 group-title="Познавательные",First TV Охота и Рыбалка
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/91629/hls/pl.m3u8
+#EXTINF:-1 group-title="Познавательные",BCU Russia 90s HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/19048/hls/pl.m3u8
+#EXTINF:-1 group-title="Познавательные",Союз
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/78716/hls/pl.m3u8
+#EXTINF:-1 group-title="Познавательные",СПАС
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/110/hls/pl.m3u8
+#EXTINF:-1 group-title="Latvia",LTV1
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/73/hls/pl.m3u8
+#EXTINF:-1 group-title="Latvia",LTV7
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/67/hls/pl.m3u8
+#EXTINF:-1 group-title="Latvia",TV3 Latvia
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/71/hls/pl.m3u8
+#EXTINF:-1 group-title="Latvia",TV3 Life
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/23/hls/pl.m3u8
+#EXTINF:-1 group-title="Latvia",TV3 Mini
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/1001/hls/pl.m3u8
+#EXTINF:-1 group-title="Latvia",TV6 Latvia
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/904/hls/pl.m3u8
+#EXTINF:-1 group-title="Latvia",TV4 Latvia
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/19956/hls/pl.m3u8
+#EXTINF:-1 group-title="Latvia",TV24
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/53887/hls/pl.m3u8
+#EXTINF:-1 group-title="Latvia",RE:TV
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/36522/hls/pl.m3u8
+#EXTINF:-1 group-title="Latvia",STV Pirmā
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/48349/hls/pl.m3u8
+#EXTINF:-1 group-title="Latvia",360 TV
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/29426/hls/pl.m3u8
+#EXTINF:-1 group-title="Latvia",8TV
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/47184/hls/pl.m3u8
+#EXTINF:-1 group-title="Latvia",OTV Latvia
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/42294/hls/pl.m3u8
+#EXTINF:-1 group-title="Latvia",3Plus Latvia
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/1003/hls/pl.m3u8
+#EXTINF:-1 group-title="Latvia",GO3 Films LV
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/19037/hls/pl.m3u8
+#EXTINF:-1 group-title="Latvia",FilmZone LV
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/53827/hls/pl.m3u8
+#EXTINF:-1 group-title="Latvia",EpicDrama LV
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/61852/hls/pl.m3u8
+#EXTINF:-1 group-title="Latvia",DUO3 LV
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/19875/hls/pl.m3u8
+#EXTINF:-1 group-title="Latvia",DUO6 LV
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/19748/hls/pl.m3u8
+#EXTINF:-1 group-title="Latvia",Канал 7 LV
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/43296/hls/pl.m3u8
+#EXTINF:-1 group-title="Latvia",1+2 LV
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/23774/hls/pl.m3u8
+#EXTINF:-1 group-title="Latvia",Nickelodeon LV
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/65872/hls/pl.m3u8
+#EXTINF:-1 group-title="Latvia",Nick Jr. LV
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/47840/hls/pl.m3u8
+#EXTINF:-1 group-title="Latvia",Kidzone LV
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/19945/hls/pl.m3u8
+#EXTINF:-1 group-title="Latvia",Latvijas Slagerkanals
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/102/hls/pl.m3u8
+#EXTINF:-1 group-title="Latvia",Mūzikas video
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/19025/hls/pl.m3u8
+#EXTINF:-1 group-title="Latvia",GO3 Sport 1 LV
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/38745/hls/pl.m3u8
+#EXTINF:-1 group-title="Latvia",GO3 Sport 2 LV
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/36634/hls/pl.m3u8
+#EXTINF:-1 group-title="Latvia",GO3 Sport Open LV
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/43824/hls/pl.m3u8
+#EXTINF:-1 group-title="Latvia",LTV1 HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/63520/hls/pl.m3u8
+#EXTINF:-1 group-title="Latvia",LTV7 HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/36273/hls/pl.m3u8
+#EXTINF:-1 group-title="Latvia",Jurmala TV
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/73192/hls/pl.m3u8
+#EXTINF:-1 group-title="Latvia",Vidusdaugavas TV
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/63109/hls/pl.m3u8
+#EXTINF:-1 group-title="Latvia",Супер Балтик
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/49018/hls/pl.m3u8
+#EXTINF:-1 group-title="Latvia",Супер Балтик Плюс
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/61038/hls/pl.m3u8
+#EXTINF:-1 group-title="Latvia",TV Extra
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/51284/hls/pl.m3u8
+#EXTINF:-1 group-title="Latvia",SmartZone HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/19537/hls/pl.m3u8
+#EXTINF:-1 group-title="Latvia",LTV1 FHD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/79447/hls/pl.m3u8
+#EXTINF:-1 group-title="Latvia",LTV7 FHD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/74974/hls/pl.m3u8
+#EXTINF:-1 group-title="Latvia",TV3 Latvia FHD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/63234/hls/pl.m3u8
+#EXTINF:-1 group-title="Latvia",TV3 Life FHD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/54829/hls/pl.m3u8
+#EXTINF:-1 group-title="Latvia",TV3 Mini FHD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/53724/hls/pl.m3u8
+#EXTINF:-1 group-title="Latvia",TV6 Latvia FHD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/39547/hls/pl.m3u8
+#EXTINF:-1 group-title="Latvia",3Plus Latvia FHD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/28452/hls/pl.m3u8
+#EXTINF:-1 group-title="Lithuania",TV1 Lithuania HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/19568/hls/pl.m3u8
+#EXTINF:-1 group-title="Lithuania",LNK HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/19584/hls/pl.m3u8
+#EXTINF:-1 group-title="Lithuania",BTV HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/19574/hls/pl.m3u8
+#EXTINF:-1 group-title="Lithuania",TV3 Lithuania HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/19582/hls/pl.m3u8
+#EXTINF:-1 group-title="Lithuania",TV6 Lithuania HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/19563/hls/pl.m3u8
+#EXTINF:-1 group-title="Lithuania",TV8 Lithuania HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/19576/hls/pl.m3u8
+#EXTINF:-1 group-title="Lithuania",3plus Lithuania
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/38324/hls/pl.m3u8
+#EXTINF:-1 group-title="Lithuania",LRT TV HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/19557/hls/pl.m3u8
+#EXTINF:-1 group-title="Lithuania",LRT Plius HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/19562/hls/pl.m3u8
+#EXTINF:-1 group-title="Lithuania",Lietuvos rytas TV HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/19591/hls/pl.m3u8
+#EXTINF:-1 group-title="Lithuania",Delfi LT HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/63882/hls/pl.m3u8
+#EXTINF:-1 group-title="Lithuania",Info TV HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/19583/hls/pl.m3u8
+#EXTINF:-1 group-title="Lithuania",Init TV HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/46643/hls/pl.m3u8
+#EXTINF:-1 group-title="Lithuania",Init Ekstra TV
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/63821/hls/pl.m3u8
+#EXTINF:-1 group-title="Lithuania",Šiaulių televizija
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/64820/hls/pl.m3u8
+#EXTINF:-1 group-title="Lithuania",Marijampole TV
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/45287/hls/pl.m3u8
+#EXTINF:-1 group-title="Lithuania",2TV
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/16190/hls/pl.m3u8
+#EXTINF:-1 group-title="Lithuania",Tavo TV
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/69285/hls/pl.m3u8
+#EXTINF:-1 group-title="Lithuania",2TV HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/43762/hls/pl.m3u8
+#EXTINF:-1 group-title="Lithuania",4TV.LT
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/73657/hls/pl.m3u8
+#EXTINF:-1 group-title="Lithuania",Gerų naujienų televizija
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/76394/hls/pl.m3u8
+#EXTINF:-1 group-title="Lithuania",Pukas TV
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/85096/hls/pl.m3u8
+#EXTINF:-1 group-title="Lithuania",Balticum
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/85489/hls/pl.m3u8
+#EXTINF:-1 group-title="Lithuania",Balticum Auksinis
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/75053/hls/pl.m3u8
+#EXTINF:-1 group-title="Lithuania",Balticum Platinum HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/19587/hls/pl.m3u8
+#EXTINF:-1 group-title="Lithuania",EPIC Drama HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/43279/hls/pl.m3u8
+#EXTINF:-1 group-title="Lithuania",TV1 Lithuania FHD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/36234/hls/pl.m3u8
+#EXTINF:-1 group-title="Lithuania",LNK FHD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/26373/hls/pl.m3u8
+#EXTINF:-1 group-title="Lithuania",BTV FHD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/53362/hls/pl.m3u8
+#EXTINF:-1 group-title="Lithuania",TV3 Lithuania FHD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/46392/hls/pl.m3u8
+#EXTINF:-1 group-title="Lithuania",TV6 Lithuania FHD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/52348/hls/pl.m3u8
+#EXTINF:-1 group-title="Lithuania",TV8 Lithuania FHD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/36239/hls/pl.m3u8
+#EXTINF:-1 group-title="Lithuania",LRT FHD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/62321/hls/pl.m3u8
+#EXTINF:-1 group-title="Lithuania",LRT Plius FHD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/45285/hls/pl.m3u8
+#EXTINF:-1 group-title="Lithuania",Lietuvos rytas TV FHD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/43662/hls/pl.m3u8
+#EXTINF:-1 group-title="Lithuania",Init TV FHD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/24672/hls/pl.m3u8
+#EXTINF:-1 group-title="Lithuania",Info TV FHD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/63662/hls/pl.m3u8
+#EXTINF:-1 group-title="Estonia",ETV
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/45892/hls/pl.m3u8
+#EXTINF:-1 group-title="Estonia",ETV 2
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/53893/hls/pl.m3u8
+#EXTINF:-1 group-title="Estonia",Eesti Kanal
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/27564/hls/pl.m3u8
+#EXTINF:-1 group-title="Estonia",ETV Plus
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/28457/hls/pl.m3u8
+#EXTINF:-1 group-title="Estonia",TV3 Estonia
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/45274/hls/pl.m3u8
+#EXTINF:-1 group-title="Estonia",TV3 Life Eesti
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/63284/hls/pl.m3u8
+#EXTINF:-1 group-title="Estonia",TV6 Estonia
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/38753/hls/pl.m3u8
+#EXTINF:-1 group-title="Estonia",Kanal 2 Estonia
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/32342/hls/pl.m3u8
+#EXTINF:-1 group-title="Estonia",DUO 4 EE
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/34521/hls/pl.m3u8
+#EXTINF:-1 group-title="Estonia",DUO 5 EE
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/23481/hls/pl.m3u8
+#EXTINF:-1 group-title="Estonia",TV3 Plus Estonia
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/63558/hls/pl.m3u8
+#EXTINF:-1 group-title="Estonia",MyHits
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/39118/hls/pl.m3u8
+#EXTINF:-1 group-title="Беларусь",Беларусь 1
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/58639/hls/pl.m3u8
+#EXTINF:-1 group-title="Беларусь",Беларусь 2
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/73193/hls/pl.m3u8
+#EXTINF:-1 group-title="Беларусь",Беларусь 3
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/83653/hls/pl.m3u8
+#EXTINF:-1 group-title="Беларусь",Беларусь 4
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/23572/hls/pl.m3u8
+#EXTINF:-1 group-title="Беларусь",Беларусь 24
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/68147/hls/pl.m3u8
+#EXTINF:-1 group-title="Беларусь",News.BY
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/52943/hls/pl.m3u8
+#EXTINF:-1 group-title="Беларусь",Беларусь 5
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/82294/hls/pl.m3u8
+#EXTINF:-1 group-title="Беларусь",ОНТ Беларусь
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/19446/hls/pl.m3u8
+#EXTINF:-1 group-title="Беларусь",СТВ Беларусь
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/44374/hls/pl.m3u8
+#EXTINF:-1 group-title="Беларусь",8 Канал Беларусь
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/43654/hls/pl.m3u8
+#EXTINF:-1 group-title="Беларусь",RTR Беларусь
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/62209/hls/pl.m3u8
+#EXTINF:-1 group-title="Беларусь",НТВ Беларусь
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/42994/hls/pl.m3u8
+#EXTINF:-1 group-title="Беларусь",БелМузТВ
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/35197/hls/pl.m3u8
+#EXTINF:-1 group-title="Беларусь",Белсат ТВ
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/19512/hls/pl.m3u8
+#EXTINF:-1 group-title="Молдавия",Moldova TV
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/43874/hls/pl.m3u8
+#EXTINF:-1 group-title="Молдавия",Moldova 1
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/33286/hls/pl.m3u8
+#EXTINF:-1 group-title="Молдавия",Moldova 2
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/34723/hls/pl.m3u8
+#EXTINF:-1 group-title="Молдавия",Star TV Moldova
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/64883/hls/pl.m3u8
+#EXTINF:-1 group-title="Молдавия",TVR Moldova
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/39372/hls/pl.m3u8
+#EXTINF:-1 group-title="Молдавия",Pro TV HD MD/RO
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/42843/hls/pl.m3u8
+#EXTINF:-1 group-title="Молдавия",TVC 21
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/28735/hls/pl.m3u8
+#EXTINF:-1 group-title="Молдавия",Jurnal TV Moldova
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/32652/hls/pl.m3u8
+#EXTINF:-1 group-title="Молдавия",N4 Moldova
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/51863/hls/pl.m3u8
+#EXTINF:-1 group-title="Молдавия",TV8 Moldova
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/25724/hls/pl.m3u8
+#EXTINF:-1 group-title="Молдавия",TCB Moldova
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/32748/hls/pl.m3u8
+#EXTINF:-1 group-title="Молдавия",NTS TV Moldova
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/46929/hls/pl.m3u8
+#EXTINF:-1 group-title="Молдавия",GRT TV Moldova
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/53284/hls/pl.m3u8
+#EXTINF:-1 group-title="Молдавия",Euronews Romania
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/47223/hls/pl.m3u8
+#EXTINF:-1 group-title="Молдавия",Agro TV Moldova
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/38721/hls/pl.m3u8
+#EXTINF:-1 group-title="Молдавия",Global24 Moldova
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/48185/hls/pl.m3u8
+#EXTINF:-1 group-title="Молдавия",Zonam TV Moldova
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/52936/hls/pl.m3u8
+#EXTINF:-1 group-title="Молдавия",Accent TV Moldova
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/39885/hls/pl.m3u8
+#EXTINF:-1 group-title="Молдавия",Gurinel Moldova
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/47730/hls/pl.m3u8
+#EXTINF:-1 group-title="Молдавия",Noroc TV Moldova
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/25734/hls/pl.m3u8
+#EXTINF:-1 group-title="Молдавия",7TV Moldova
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/32005/hls/pl.m3u8
+#EXTINF:-1 group-title="Молдавия",Cinema 1 Moldova
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/45847/hls/pl.m3u8
+#EXTINF:-1 group-title="Молдавия",Exclusiv TV Moldova
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/20995/hls/pl.m3u8
+#EXTINF:-1 group-title="Другие Регионы",Армения HD (AM)
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/43234/hls/pl.m3u8
+#EXTINF:-1 group-title="Другие Регионы",Армения ТВ SAT (AM)
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/121/hls/pl.m3u8
+#EXTINF:-1 group-title="Другие Регионы",Shant HD (AM)
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/48216/hls/pl.m3u8
+#EXTINF:-1 group-title="Другие Регионы",Kentron HD (AM)
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/31849/hls/pl.m3u8
+#EXTINF:-1 group-title="Другие Регионы",5TV HD (AM)
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/27439/hls/pl.m3u8
+#EXTINF:-1 group-title="Другие Регионы",Premium 1 Armenia (AM)
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/41703/hls/pl.m3u8
+#EXTINF:-1 group-title="Другие Регионы",New Armenia HD (AM)
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/61284/hls/pl.m3u8
+#EXTINF:-1 group-title="Другие Регионы",Nur TV (AM)
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/63194/hls/pl.m3u8
+#EXTINF:-1 group-title="Другие Регионы",ATV HD (AM)
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/48347/hls/pl.m3u8
+#EXTINF:-1 group-title="Другие Регионы",Fresh (AM)
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/59382/hls/pl.m3u8
+#EXTINF:-1 group-title="Другие Регионы",ATV HD (AZ)
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/62374/hls/pl.m3u8
+#EXTINF:-1 group-title="Другие Регионы",CBC (AZ)
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/41774/hls/pl.m3u8
+#EXTINF:-1 group-title="Другие Регионы",AZ TV (AZ)
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/64284/hls/pl.m3u8
+#EXTINF:-1 group-title="Другие Регионы",Ictimal TV (AZ)
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/72428/hls/pl.m3u8
+#EXTINF:-1 group-title="Другие Регионы",Xezer TV (AZ)
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/78239/hls/pl.m3u8
+#EXTINF:-1 group-title="Другие Регионы",Gun AZ (AZ)
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/29364/hls/pl.m3u8
+#EXTINF:-1 group-title="Другие Регионы",Yoshlar (UZ)
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/59274/hls/pl.m3u8
+#EXTINF:-1 group-title="Другие Регионы",Bolajon (UZ)
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/61848/hls/pl.m3u8
+#EXTINF:-1 group-title="Другие Регионы",Dunyo Boylab (UZ)
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/49485/hls/pl.m3u8
+#EXTINF:-1 group-title="Другие Регионы",Kinoteatr (UZ)
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/68275/hls/pl.m3u8
+#EXTINF:-1 group-title="Другие Регионы",Navo (UZ)
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/73696/hls/pl.m3u8
+#EXTINF:-1 group-title="Другие Регионы",Sport (UZ)
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/38594/hls/pl.m3u8
+#EXTINF:-1 group-title="Другие Регионы",Toshkent. (UZ)
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/42857/hls/pl.m3u8
+#EXTINF:-1 group-title="Другие Регионы",MY 5 (UZ)
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/62183/hls/pl.m3u8
+#EXTINF:-1 group-title="Другие Регионы",Первый Канал Евразия (KZ)
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/23885/hls/pl.m3u8
+#EXTINF:-1 group-title="Другие Регионы",Kazakh HD (KZ)
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/83747/hls/pl.m3u8
+#EXTINF:-1 group-title="Другие Регионы",Хабар (KZ)
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/52847/hls/pl.m3u8
+#EXTINF:-1 group-title="Другие Регионы",Хабар 24 (KZ)
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/94327/hls/pl.m3u8
+#EXTINF:-1 group-title="Другие Регионы",Qazaqstan (KZ)
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/72683/hls/pl.m3u8
+#EXTINF:-1 group-title="Другие Регионы",Алматы ТВ (KZ)
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/83619/hls/pl.m3u8
+#EXTINF:-1 group-title="Другие Регионы",Астана ТВ (KZ)
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/62551/hls/pl.m3u8
+#EXTINF:-1 group-title="Другие Регионы",КТК (KZ)
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/55817/hls/pl.m3u8
+#EXTINF:-1 group-title="Другие Регионы",7 канал (KZ)
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/43846/hls/pl.m3u8
+#EXTINF:-1 group-title="Другие Регионы",31 канал (KZ)
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/93616/hls/pl.m3u8
+#EXTINF:-1 group-title="Другие Регионы",НТК (KZ)
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/73507/hls/pl.m3u8
+#EXTINF:-1 group-title="Другие Регионы",ТНВ Татарстан
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/49840/hls/pl.m3u8
+#EXTINF:-1 group-title="Другие Регионы",RAI 1 (IT)
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/92732/hls/pl.m3u8
+#EXTINF:-1 group-title="Другие Регионы",RAI 2 (IT)
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/93627/hls/pl.m3u8
+#EXTINF:-1 group-title="Другие Регионы",RAI 3 (IT)
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/94776/hls/pl.m3u8
+#EXTINF:-1 group-title="Другие Регионы",RAI 4 (IT)
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/97359/hls/pl.m3u8
+#EXTINF:-1 group-title="Другие Регионы",RAI 5 (IT)
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/95773/hls/pl.m3u8
+#EXTINF:-1 group-title="Другие Регионы",RAI News 24 (IT)
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/97471/hls/pl.m3u8
+#EXTINF:-1 group-title="Другие Регионы",RAI Premium (IT)
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/92861/hls/pl.m3u8
+#EXTINF:-1 group-title="Другие Регионы",RAI Sport (IT)
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/98327/hls/pl.m3u8
+#EXTINF:-1 group-title="Другие Регионы",ATV HD (TR)
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/73273/hls/pl.m3u8
+#EXTINF:-1 group-title="Другие Регионы",Show TV HD (TR)
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/51848/hls/pl.m3u8
+#EXTINF:-1 group-title="Другие Регионы",Kanal D HD (TR)
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/53269/hls/pl.m3u8
+#EXTINF:-1 group-title="Другие Регионы",NTV HD (TR)
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/61747/hls/pl.m3u8
+#EXTINF:-1 group-title="Другие Регионы",Arirang
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/63827/hls/pl.m3u8
+#EXTINF:-1 group-title="Другие Регионы",Test Chanell (Only Test)
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/99999/hls/pl.m3u8
+#EXTINF:-1 group-title="Другие Регионы",TEST REC
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/99977/hls/pl.m3u8
+#EXTINF:-1 group-title="Ukraine",1+1 Марафон
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/28937/hls/pl.m3u8
+#EXTINF:-1 group-title="Ukraine",1+1 Україна
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/27652/hls/pl.m3u8
+#EXTINF:-1 group-title="Ukraine",ICTV
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/500/hls/pl.m3u8
+#EXTINF:-1 group-title="Ukraine",Iнтер
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/501/hls/pl.m3u8
+#EXTINF:-1 group-title="Ukraine",Iнтер+
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/34629/hls/pl.m3u8
+#EXTINF:-1 group-title="Ukraine",НТН
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/18019/hls/pl.m3u8
+#EXTINF:-1 group-title="Ukraine",СТБ
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/503/hls/pl.m3u8
+#EXTINF:-1 group-title="Ukraine",ТЕТ
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/59782/hls/pl.m3u8
+#EXTINF:-1 group-title="Ukraine",Новый канал
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/18023/hls/pl.m3u8
+#EXTINF:-1 group-title="Ukraine",5 канал
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/18025/hls/pl.m3u8
+#EXTINF:-1 group-title="Ukraine",2+2
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/18657/hls/pl.m3u8
+#EXTINF:-1 group-title="Ukraine",Оце ТВ
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/28449/hls/pl.m3u8
+#EXTINF:-1 group-title="Ukraine",Zoom
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/36327/hls/pl.m3u8
+#EXTINF:-1 group-title="Ukraine",Униан ТВ
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/54782/hls/pl.m3u8
+#EXTINF:-1 group-title="Ukraine",К1
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/18020/hls/pl.m3u8
+#EXTINF:-1 group-title="Ukraine",К2
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/18022/hls/pl.m3u8
+#EXTINF:-1 group-title="Ukraine",Enter-фільм
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/52584/hls/pl.m3u8
+#EXTINF:-1 group-title="Ukraine",Квартал ТВ
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/61055/hls/pl.m3u8
+#EXTINF:-1 group-title="Ukraine",Бігуді
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/54882/hls/pl.m3u8
+#EXTINF:-1 group-title="Ukraine",Мега
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/18007/hls/pl.m3u8
+#EXTINF:-1 group-title="Ukraine",Еспресо TV
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/18013/hls/pl.m3u8
+#EXTINF:-1 group-title="Ukraine",Пиксель
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/18008/hls/pl.m3u8
+#EXTINF:-1 group-title="Ukraine",ПлюсПлюс
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/47906/hls/pl.m3u8
+#EXTINF:-1 group-title="Ukraine",Суспільне Культура
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/38016/hls/pl.m3u8
+#EXTINF:-1 group-title="Ukraine",Тера
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/18004/hls/pl.m3u8
+#EXTINF:-1 group-title="Ukraine",Наука
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/18005/hls/pl.m3u8
+#EXTINF:-1 group-title="Ukraine",Фауна
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/18006/hls/pl.m3u8
+#EXTINF:-1 group-title="Ukraine",Трофей
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/18001/hls/pl.m3u8
+#EXTINF:-1 group-title="Ukraine",Дача
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/18002/hls/pl.m3u8
+#EXTINF:-1 group-title="Ukraine",Сонце
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/48832/hls/pl.m3u8
+#EXTINF:-1 group-title="Ukraine",24 Канал
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/119/hls/pl.m3u8
+#EXTINF:-1 group-title="Ukraine",Прямий HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/18015/hls/pl.m3u8
+#EXTINF:-1 group-title="Ukraine",Перший
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/46296/hls/pl.m3u8
+#EXTINF:-1 group-title="Ukraine",Правда ТУТ
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/18003/hls/pl.m3u8
+#EXTINF:-1 group-title="Ukraine",FREEДОМ UATV
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/35873/hls/pl.m3u8
+#EXTINF:-1 group-title="Ukraine",8 Канал UA
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/44992/hls/pl.m3u8
+#EXTINF:-1 group-title="Ukraine",Суспільне Київ
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/33761/hls/pl.m3u8
+#EXTINF:-1 group-title="Ukraine",Третий Цифровой / Рада
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/38856/hls/pl.m3u8
+#EXTINF:-1 group-title="Ukraine",Ми - Україна
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/72005/hls/pl.m3u8
+#EXTINF:-1 group-title="Ukraine",Ми-Україна+
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/73674/hls/pl.m3u8
+#EXTINF:-1 group-title="Ukraine",1+1 Марафон HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/62846/hls/pl.m3u8
+#EXTINF:-1 group-title="Ukraine",1+1 Україна HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/53229/hls/pl.m3u8
+#EXTINF:-1 group-title="Ukraine",ICTV HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/47927/hls/pl.m3u8
+#EXTINF:-1 group-title="Ukraine",ICTV 2 HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/39117/hls/pl.m3u8
+#EXTINF:-1 group-title="Ukraine",Iнтер HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/53372/hls/pl.m3u8
+#EXTINF:-1 group-title="Ukraine",Iнтер+ HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/54742/hls/pl.m3u8
+#EXTINF:-1 group-title="Ukraine",НТН HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/32938/hls/pl.m3u8
+#EXTINF:-1 group-title="Ukraine",СТБ HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/61548/hls/pl.m3u8
+#EXTINF:-1 group-title="Ukraine",ТЕТ HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/29764/hls/pl.m3u8
+#EXTINF:-1 group-title="Ukraine",Новый Канал HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/43869/hls/pl.m3u8
+#EXTINF:-1 group-title="Ukraine",2+2 HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/27654/hls/pl.m3u8
+#EXTINF:-1 group-title="Ukraine",Zoom HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/42848/hls/pl.m3u8
+#EXTINF:-1 group-title="Ukraine",Enter-фільм HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/61885/hls/pl.m3u8
+#EXTINF:-1 group-title="Ukraine",Мега HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/32881/hls/pl.m3u8
+#EXTINF:-1 group-title="Ukraine",К1 HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/48992/hls/pl.m3u8
+#EXTINF:-1 group-title="Ukraine",К2 HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/29337/hls/pl.m3u8
+#EXTINF:-1 group-title="Ukraine",М1 HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/39426/hls/pl.m3u8
+#EXTINF:-1 group-title="Ukraine",М2 HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/49446/hls/pl.m3u8
+#EXTINF:-1 group-title="Ukraine",ПлюсПлюс HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/38725/hls/pl.m3u8
+#EXTINF:-1 group-title="Ukraine",Пиксель HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/54621/hls/pl.m3u8
+#EXTINF:-1 group-title="Ukraine",Суспiльне Одеса
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/54629/hls/pl.m3u8
+#EXTINF:-1 group-title="Ukraine",English Club TV
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/11090/hls/pl.m3u8
+#EXTINF:-1 group-title="Ukraine",First TV Cinema UA
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/79236/hls/pl.m3u8
+#EXTINF:-1 group-title="Ukraine",First TV Mult UA
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/82538/hls/pl.m3u8
+#EXTINF:-1 group-title="Poland",TVP Polonia
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/10094/hls/pl.m3u8
+#EXTINF:-1 group-title="Poland",TVP
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/46732/hls/pl.m3u8
+#EXTINF:-1 group-title="Poland",TVP1
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/63482/hls/pl.m3u8
+#EXTINF:-1 group-title="Poland",TVP2
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/35691/hls/pl.m3u8
+#EXTINF:-1 group-title="Poland",TV Republika
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/43723/hls/pl.m3u8
+#EXTINF:-1 group-title="Poland",TV4 Poland
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/43619/hls/pl.m3u8
+#EXTINF:-1 group-title="Poland",TV6 Poland
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/69885/hls/pl.m3u8
+#EXTINF:-1 group-title="Poland",TVN 7
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/38462/hls/pl.m3u8
+#EXTINF:-1 group-title="Poland",Puls 2
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/36629/hls/pl.m3u8
+#EXTINF:-1 group-title="Poland",TTV HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/57238/hls/pl.m3u8
+#EXTINF:-1 group-title="Poland",TVN
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/54723/hls/pl.m3u8
+#EXTINF:-1 group-title="Poland",TVN Turbo
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/47826/hls/pl.m3u8
+#EXTINF:-1 group-title="Poland",TVN 24
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/64924/hls/pl.m3u8
+#EXTINF:-1 group-title="Poland",TVN24 BiS HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/58326/hls/pl.m3u8
+#EXTINF:-1 group-title="Poland",TVN Fabula
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/37824/hls/pl.m3u8
+#EXTINF:-1 group-title="Poland",TVP Info
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/47345/hls/pl.m3u8
+#EXTINF:-1 group-title="Poland",TVP3 Info
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/53745/hls/pl.m3u8
+#EXTINF:-1 group-title="Poland",Polsat HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/34981/hls/pl.m3u8
+#EXTINF:-1 group-title="Poland",Polsat 2 HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/65391/hls/pl.m3u8
+#EXTINF:-1 group-title="Poland",Polsat News
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/48196/hls/pl.m3u8
+#EXTINF:-1 group-title="Poland",Polsat News 2
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/47374/hls/pl.m3u8
+#EXTINF:-1 group-title="Poland",Polsat Cafe HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/47208/hls/pl.m3u8
+#EXTINF:-1 group-title="Poland",4FUN
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/64235/hls/pl.m3u8
+#EXTINF:-1 group-title="Poland",Ale Kino!
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/36472/hls/pl.m3u8
+#EXTINF:-1 group-title="Poland",13 Ulica HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/27843/hls/pl.m3u8
+#EXTINF:-1 group-title="Poland",TNT Polska
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/47376/hls/pl.m3u8
+#EXTINF:-1 group-title="Poland",Kino Polska
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/46993/hls/pl.m3u8
+#EXTINF:-1 group-title="Poland",TVP Historia
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/62975/hls/pl.m3u8
+#EXTINF:-1 group-title="Poland",HBO HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/53629/hls/pl.m3u8
+#EXTINF:-1 group-title="Poland",HBO2 HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/49923/hls/pl.m3u8
+#EXTINF:-1 group-title="Poland",HBO3 HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/63521/hls/pl.m3u8
+#EXTINF:-1 group-title="Poland",Polsat Film
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/47382/hls/pl.m3u8
+#EXTINF:-1 group-title="Poland",FilmBox Action
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/37547/hls/pl.m3u8
+#EXTINF:-1 group-title="Poland",FilmBox Extra
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/39235/hls/pl.m3u8
+#EXTINF:-1 group-title="Poland",FilmBox Premium
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/61927/hls/pl.m3u8
+#EXTINF:-1 group-title="Poland",HGTV
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/34773/hls/pl.m3u8
+#EXTINF:-1 group-title="Poland",Teletoon+
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/62995/hls/pl.m3u8
+#EXTINF:-1 group-title="Poland",Mini Mini
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/54830/hls/pl.m3u8
+#EXTINF:-1 group-title="Poland",Canal Plus Sport
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/33662/hls/pl.m3u8
+#EXTINF:-1 group-title="Poland",Canal Plus Sport 2
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/55352/hls/pl.m3u8
+#EXTINF:-1 group-title="Poland",Canal Plus Sport 3
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/63534/hls/pl.m3u8
+#EXTINF:-1 group-title="Poland",Canal Plus Sport 4
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/47762/hls/pl.m3u8
+#EXTINF:-1 group-title="Poland",Canal Plus Sport 5
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/47723/hls/pl.m3u8
+#EXTINF:-1 group-title="Poland",Polsat Sport 1 HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/52243/hls/pl.m3u8
+#EXTINF:-1 group-title="Poland",Polsat Sport 2 HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/43228/hls/pl.m3u8
+#EXTINF:-1 group-title="Poland",TVP Sport
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/27360/hls/pl.m3u8
+#EXTINF:-1 group-title="Poland",Sport Klub
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/36283/hls/pl.m3u8
+#EXTINF:-1 group-title="Poland",Motowizja TV
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/64752/hls/pl.m3u8
+#EXTINF:-1 group-title="Poland",Extreme Sports
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/35983/hls/pl.m3u8
+#EXTINF:-1 group-title="Poland",Golf Channel
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/26781/hls/pl.m3u8
+#EXTINF:-1 group-title="Poland",Golf+
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/38724/hls/pl.m3u8
+#EXTINF:-1 group-title="Poland",Eleven Sports 1
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/37729/hls/pl.m3u8
+#EXTINF:-1 group-title="Poland",Eleven Sports 2
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/63872/hls/pl.m3u8
+#EXTINF:-1 group-title="Poland",Eleven Sports 3
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/37751/hls/pl.m3u8
+#EXTINF:-1 group-title="Poland",Eleven Sports 4
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/63260/hls/pl.m3u8
+#EXTINF:-1 group-title="Germany",Das Erste HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/151606/hls/pl.m3u8
+#EXTINF:-1 group-title="Germany",ZDF HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/151611/hls/pl.m3u8
+#EXTINF:-1 group-title="Germany",RTL HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/151624/hls/pl.m3u8
+#EXTINF:-1 group-title="Germany",RTL II HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/151625/hls/pl.m3u8
+#EXTINF:-1 group-title="Germany",Super RTL HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/151623/hls/pl.m3u8
+#EXTINF:-1 group-title="Germany",ProSieben HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/151641/hls/pl.m3u8
+#EXTINF:-1 group-title="Germany",ProSieben Maxx HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/151642/hls/pl.m3u8
+#EXTINF:-1 group-title="Germany",TELE 5 HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/151638/hls/pl.m3u8
+#EXTINF:-1 group-title="Germany",VOX HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/151627/hls/pl.m3u8
+#EXTINF:-1 group-title="Germany",kabel eins
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/151645/hls/pl.m3u8
+#EXTINF:-1 group-title="Germany",Sat.1 HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/151643/hls/pl.m3u8
+#EXTINF:-1 group-title="Germany",Sat1 Gold HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/151644/hls/pl.m3u8
+#EXTINF:-1 group-title="Germany",Sixx HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/151634/hls/pl.m3u8
+#EXTINF:-1 group-title="Germany",RTL Nitro HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/151626/hls/pl.m3u8
+#EXTINF:-1 group-title="Germany",3 Sat HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/141563/hls/pl.m3u8
+#EXTINF:-1 group-title="Germany",DMAX HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/151639/hls/pl.m3u8
+#EXTINF:-1 group-title="Germany",TLC HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/151616/hls/pl.m3u8
+#EXTINF:-1 group-title="Germany",ARTE HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/151612/hls/pl.m3u8
+#EXTINF:-1 group-title="Germany",Disney Channel HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/151635/hls/pl.m3u8
+#EXTINF:-1 group-title="Germany",WELT HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/151646/hls/pl.m3u8
+#EXTINF:-1 group-title="Germany",n-tv HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/151628/hls/pl.m3u8
+#EXTINF:-1 group-title="Germany",Tagesschau 24
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/23752/hls/pl.m3u8
+#EXTINF:-1 group-title="Germany",RT DE
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/53842/hls/pl.m3u8
+#EXTINF:-1 group-title="Germany",ORF I
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/141513/hls/pl.m3u8
+#EXTINF:-1 group-title="Germany",ORF II
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/141579/hls/pl.m3u8
+#EXTINF:-1 group-title="Germany",ORF III
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/141531/hls/pl.m3u8
+#EXTINF:-1 group-title="Germany",ZDF Neo HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/38874/hls/pl.m3u8
+#EXTINF:-1 group-title="Germany",ZDF info HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/64239/hls/pl.m3u8
+#EXTINF:-1 group-title="Germany",Sport 1 DE
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/161606/hls/pl.m3u8
+#EXTINF:-1 group-title="Germany",ORF Sport+
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/141578/hls/pl.m3u8
+#EXTINF:-1 group-title="Cyprus",Vergina Cyprus
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/53429/hls/pl.m3u8
+#EXTINF:-1 group-title="Cyprus",Omega Cyprus
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/32847/hls/pl.m3u8
+#EXTINF:-1 group-title="Cyprus",RIK 1 Cyprus
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/54291/hls/pl.m3u8
+#EXTINF:-1 group-title="Cyprus",RIK 2 Cyprus
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/29649/hls/pl.m3u8
+#EXTINF:-1 group-title="Cyprus",Plus TV Cyprus
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/34457/hls/pl.m3u8
+#EXTINF:-1 group-title="Cyprus",Sigma TV Cyprus
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/65285/hls/pl.m3u8
+#EXTINF:-1 group-title="Cyprus",ANT1 Cyprus
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/27653/hls/pl.m3u8
+#EXTINF:-1 group-title="Cyprus",Capital Cyprus
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/63775/hls/pl.m3u8
+#EXTINF:-1 group-title="Cyprus",Extra Cyprus
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/35663/hls/pl.m3u8
+#EXTINF:-1 group-title="Cyprus",Alpha Cyprus
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/35497/hls/pl.m3u8
+#EXTINF:-1 group-title="Cyprus",Skai Greece
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/51896/hls/pl.m3u8
+#EXTINF:-1 group-title="Cyprus",ANT1 Greece
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/45296/hls/pl.m3u8
+#EXTINF:-1 group-title="Cyprus",Mega Greece
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/42186/hls/pl.m3u8
+#EXTINF:-1 group-title="Cyprus",Star Greece
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/61963/hls/pl.m3u8
+#EXTINF:-1 group-title="Cyprus",Alpha Greece
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/29527/hls/pl.m3u8
+#EXTINF:-1 group-title="Cyprus",Makedonia Greece
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/63029/hls/pl.m3u8
+#EXTINF:-1 group-title="Cyprus",Vouli Greece
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/43775/hls/pl.m3u8
+#EXTINF:-1 group-title="Cyprus",ERT1 Greece
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/61996/hls/pl.m3u8
+#EXTINF:-1 group-title="Cyprus",ERT2 Greece
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/36797/hls/pl.m3u8
+#EXTINF:-1 group-title="Cyprus",ERT3 Greece
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/39955/hls/pl.m3u8
+#EXTINF:-1 group-title="Cyprus",Alert
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/76298/hls/pl.m3u8
+#EXTINF:-1 group-title="Cyprus",Corfu TV
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/76942/hls/pl.m3u8
+#EXTINF:-1 group-title="Cyprus",Ionian Channel Cy
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/76893/hls/pl.m3u8
+#EXTINF:-1 group-title="Georgia",1 TV Georgia (GE)
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/22837/hls/pl.m3u8
+#EXTINF:-1 group-title="Georgia",GDS TV (GE)
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/29785/hls/pl.m3u8
+#EXTINF:-1 group-title="Georgia",Qartuli (GE)
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/46119/hls/pl.m3u8
+#EXTINF:-1 group-title="Georgia",Ajara TV (GE)
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/33668/hls/pl.m3u8
+#EXTINF:-1 group-title="Georgia",Imedi HD (GE)
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/65371/hls/pl.m3u8
+#EXTINF:-1 group-title="Georgia",Comedy Arkhi (GE)
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/55329/hls/pl.m3u8
+#EXTINF:-1 group-title="Georgia",Mtavari Arkhi (GE)
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/29653/hls/pl.m3u8
+#EXTINF:-1 group-title="Georgia",Pos TV (GE)
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/49886/hls/pl.m3u8
+#EXTINF:-1 group-title="Georgia",TV Pirveli (GE)
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/58525/hls/pl.m3u8
+#EXTINF:-1 group-title="Georgia",Maestro (GE)
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/44095/hls/pl.m3u8
+#EXTINF:-1 group-title="Georgia",Rustavi 2 (GE)
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/59735/hls/pl.m3u8
+#EXTINF:-1 group-title="Georgia",Formula (GE)
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/58432/hls/pl.m3u8
+#EXTINF:-1 group-title="Georgia",Obieqtivi TV
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/62095/hls/pl.m3u8
+#EXTINF:-1 group-title="Georgia",Palitra News (GE)
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/56397/hls/pl.m3u8
+#EXTINF:-1 group-title="Georgia",TV 25 (GE)
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/44972/hls/pl.m3u8
+#EXTINF:-1 group-title="Кинозалы",CineMan
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/53382/hls/pl.m3u8
+#EXTINF:-1 group-title="Кинозалы",Cineman Action
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/63846/hls/pl.m3u8
+#EXTINF:-1 group-title="Кинозалы",Cineman Катастрофы
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/53874/hls/pl.m3u8
+#EXTINF:-1 group-title="Кинозалы",CineMan Thriller
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/45284/hls/pl.m3u8
+#EXTINF:-1 group-title="Кинозалы",CineMan Top
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/29842/hls/pl.m3u8
+#EXTINF:-1 group-title="Кинозалы",CineMan Marvel
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/47931/hls/pl.m3u8
+#EXTINF:-1 group-title="Кинозалы",CineMan Ужасы
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/47298/hls/pl.m3u8
+#EXTINF:-1 group-title="Кинозалы",CineMan Комедия
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/64557/hls/pl.m3u8
+#EXTINF:-1 group-title="Кинозалы",Cineman Мелодрама
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/35582/hls/pl.m3u8
+#EXTINF:-1 group-title="Кинозалы",Cineman MiniSeries
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/52239/hls/pl.m3u8
+#EXTINF:-1 group-title="Кинозалы",CineMan Premium
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/30448/hls/pl.m3u8
+#EXTINF:-1 group-title="Кинозалы",CineMan VHS
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/59429/hls/pl.m3u8
+#EXTINF:-1 group-title="Кинозалы",CineMan РуКино
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/27445/hls/pl.m3u8
+#EXTINF:-1 group-title="Кинозалы",CineMan Сваты
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/62337/hls/pl.m3u8
+#EXTINF:-1 group-title="Кинозалы",CineMan Пес
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/28488/hls/pl.m3u8
+#EXTINF:-1 group-title="Кинозалы",CineMan Лесник
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/37746/hls/pl.m3u8
+#EXTINF:-1 group-title="Кинозалы",CineMan Ментовские войны
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/45271/hls/pl.m3u8
+#EXTINF:-1 group-title="Кинозалы",CineMan Криминальные Сериалы
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/62853/hls/pl.m3u8
+#EXTINF:-1 group-title="Кинозалы",Cineman Военные сериалы
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/52947/hls/pl.m3u8
+#EXTINF:-1 group-title="Кинозалы",CineMan Комедийные Сериалы
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/64376/hls/pl.m3u8
+#EXTINF:-1 group-title="Кинозалы",CineMan Скорая Помощь
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/56632/hls/pl.m3u8
+#EXTINF:-1 group-title="Кинозалы",Cineman OLD 4K
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/61632/hls/pl.m3u8
+#EXTINF:-1 group-title="Кинозалы",Cineman СССР 4K
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/56216/hls/pl.m3u8
+#EXTINF:-1 group-title="Кинозалы",Fresh Premiere
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/87428/hls/pl.m3u8
+#EXTINF:-1 group-title="Кинозалы",Fresh Cinema
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/89310/hls/pl.m3u8
+#EXTINF:-1 group-title="Кинозалы",Fresh Adventure
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/87295/hls/pl.m3u8
+#EXTINF:-1 group-title="Кинозалы",Fresh Fantastic
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/79274/hls/pl.m3u8
+#EXTINF:-1 group-title="Кинозалы",Fresh Comedy
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/86727/hls/pl.m3u8
+#EXTINF:-1 group-title="Кинозалы",Fresh Family
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/88549/hls/pl.m3u8
+#EXTINF:-1 group-title="Кинозалы",Fresh Romantic
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/89664/hls/pl.m3u8
+#EXTINF:-1 group-title="Кинозалы",Fresh Rating
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/82839/hls/pl.m3u8
+#EXTINF:-1 group-title="Кинозалы",Fresh Thriller
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/81847/hls/pl.m3u8
+#EXTINF:-1 group-title="Кинозалы",Fresh Horror
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/74875/hls/pl.m3u8
+#EXTINF:-1 group-title="Кинозалы",Fresh Series
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/75819/hls/pl.m3u8
+#EXTINF:-1 group-title="Кинозалы",Fresh VHS
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/73957/hls/pl.m3u8
+#EXTINF:-1 group-title="Кинозалы",Fresh Russian
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/69446/hls/pl.m3u8
+#EXTINF:-1 group-title="Кинозалы",Fresh Soviet
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/61859/hls/pl.m3u8
+#EXTINF:-1 group-title="Кинозалы",Premiere HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/19550/hls/pl.m3u8
+#EXTINF:-1 group-title="Кинозалы",Premium HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/19547/hls/pl.m3u8
+#EXTINF:-1 group-title="Кинозалы",Thriller HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/19677/hls/pl.m3u8
+#EXTINF:-1 group-title="Кинозалы",Paradise HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/19551/hls/pl.m3u8
+#EXTINF:-1 group-title="Кинозалы",Paradox HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/47349/hls/pl.m3u8
+#EXTINF:-1 group-title="Кинозалы",Victory HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/65234/hls/pl.m3u8
+#EXTINF:-1 group-title="Кинозалы",VHS HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/34745/hls/pl.m3u8
+#EXTINF:-1 group-title="Кинозалы",Insomnia HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/27743/hls/pl.m3u8
+#EXTINF:-1 group-title="Кинозалы",РуКино HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/19549/hls/pl.m3u8
+#EXTINF:-1 group-title="Кинозалы",Serial HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/64127/hls/pl.m3u8
+#EXTINF:-1 group-title="Кинозалы",USSR
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/47342/hls/pl.m3u8
+#EXTINF:-1 group-title="Кинозалы",First TV Action
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/72617/hls/pl.m3u8
+#EXTINF:-1 group-title="Кинозалы",First TV Criminal
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/78242/hls/pl.m3u8
+#EXTINF:-1 group-title="Кинозалы",First TV Cinema
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/78258/hls/pl.m3u8
+#EXTINF:-1 group-title="Кинозалы",First TV Комедии СССР
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/92588/hls/pl.m3u8
+#EXTINF:-1 group-title="Кинозалы",BCU Media
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/19462/hls/pl.m3u8
+#EXTINF:-1 group-title="Кинозалы",BCU Action HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/19015/hls/pl.m3u8
+#EXTINF:-1 group-title="Кинозалы",BCU Fantastic HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/19012/hls/pl.m3u8
+#EXTINF:-1 group-title="Кинозалы",BCU Catastrophe HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/19017/hls/pl.m3u8
+#EXTINF:-1 group-title="Кинозалы",BCU Reality HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/19040/hls/pl.m3u8
+#EXTINF:-1 group-title="Кинозалы",BCU Premiere HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/19016/hls/pl.m3u8
+#EXTINF:-1 group-title="Кинозалы",BCU Marvel HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/19011/hls/pl.m3u8
+#EXTINF:-1 group-title="Кинозалы",BCU FilMystic HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/19014/hls/pl.m3u8
+#EXTINF:-1 group-title="Кинозалы",BCU Comedy HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/19013/hls/pl.m3u8
+#EXTINF:-1 group-title="Кинозалы",BCU Cinema HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/19028/hls/pl.m3u8
+#EXTINF:-1 group-title="Кинозалы",BCU Cinema+ HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/19027/hls/pl.m3u8
+#EXTINF:-1 group-title="Кинозалы",BCU History HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/19022/hls/pl.m3u8
+#EXTINF:-1 group-title="Кинозалы",BCU Criminal HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/59882/hls/pl.m3u8
+#EXTINF:-1 group-title="Кинозалы",BCU Stars HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/19023/hls/pl.m3u8
+#EXTINF:-1 group-title="Кинозалы",BCU Survival HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/63772/hls/pl.m3u8
+#EXTINF:-1 group-title="Кинозалы",BCU Cosmo HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/19383/hls/pl.m3u8
+#EXTINF:-1 group-title="Кинозалы",BCU TruMotion HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/26739/hls/pl.m3u8
+#EXTINF:-1 group-title="Кинозалы",BCU Romantic HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/19024/hls/pl.m3u8
+#EXTINF:-1 group-title="Кинозалы",BCU Кинорейтинг HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/19026/hls/pl.m3u8
+#EXTINF:-1 group-title="Кинозалы",BCU VHS HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/19019/hls/pl.m3u8
+#EXTINF:-1 group-title="Кинозалы",BCU Russian HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/19018/hls/pl.m3u8
+#EXTINF:-1 group-title="Кинозалы",BCU RUSerial HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/19030/hls/pl.m3u8
+#EXTINF:-1 group-title="Кинозалы",BCU Фильмы СССР HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/19029/hls/pl.m3u8
+#EXTINF:-1 group-title="Кинозалы",BCU Сваты 4K
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/19036/hls/pl.m3u8
+#EXTINF:-1 group-title="Кинозалы",BCU Premiere 1 HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/19031/hls/pl.m3u8
+#EXTINF:-1 group-title="Кинозалы",BCU Premiere 2 HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/19032/hls/pl.m3u8
+#EXTINF:-1 group-title="Кинозалы",BCU Premiere 3 HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/19033/hls/pl.m3u8
+#EXTINF:-1 group-title="Кинозалы",BCU Ultra 4K
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/19038/hls/pl.m3u8
+#EXTINF:-1 group-title="Кинозалы",BCU Premiere Ultra 4K
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/19039/hls/pl.m3u8
+#EXTINF:-1 group-title="Кинозалы",Premiere HD 1
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/33691/hls/pl.m3u8
+#EXTINF:-1 group-title="Кинозалы",Premiere HD 2
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/29539/hls/pl.m3u8
+#EXTINF:-1 group-title="Кинозалы",Premiere HD 3
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/47394/hls/pl.m3u8
+#EXTINF:-1 group-title="Кинозалы",Premiere HD 4
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/52961/hls/pl.m3u8
+#EXTINF:-1 group-title="Кинозалы Dosug TV",Dosug TV HIT
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/16030/hls/pl.m3u8
+#EXTINF:-1 group-title="Кинозалы Dosug TV",Dosug TV Fantastic
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/16034/hls/pl.m3u8
+#EXTINF:-1 group-title="Кинозалы Dosug TV",Dosug TV Marvel
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/16046/hls/pl.m3u8
+#EXTINF:-1 group-title="Кинозалы Dosug TV",Dosug TV History
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/16045/hls/pl.m3u8
+#EXTINF:-1 group-title="Кинозалы Dosug TV",Dosug TV Horror
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/16032/hls/pl.m3u8
+#EXTINF:-1 group-title="Кинозалы Dosug TV",Dosug TV Comedy
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/16024/hls/pl.m3u8
+#EXTINF:-1 group-title="Кинозалы Dosug TV",Dosug TV Russian
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/16037/hls/pl.m3u8
+#EXTINF:-1 group-title="Кинозалы Dosug TV",Dosug TV VHS
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/16021/hls/pl.m3u8
+#EXTINF:-1 group-title="Кинозалы Dosug TV",Dosug TV Сериал
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/16036/hls/pl.m3u8
+#EXTINF:-1 group-title="Кинозалы Dosug TV",Dosug TV Kids
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/16042/hls/pl.m3u8
+#EXTINF:-1 group-title="Кинозалы Dosug TV",Dosug TV СССР
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/16010/hls/pl.m3u8
+#EXTINF:-1 group-title="Кинозалы Dosug TV",Dosug TV Сваты
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/16033/hls/pl.m3u8
+#EXTINF:-1 group-title="Кинозалы Dosug TV",Dosug TV Детектив
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/16048/hls/pl.m3u8
+#EXTINF:-1 group-title="Кинозалы Dosug TV",Dosug TV New
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/16053/hls/pl.m3u8
+#EXTINF:-1 group-title="Кинозалы Dosug TV",Dosug TV Скорая помощь
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/16054/hls/pl.m3u8
+#EXTINF:-1 group-title="Кинозалы Dosug TV",Dosug TV Новогодний
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/16052/hls/pl.m3u8
+#EXTINF:-1 group-title="XXX",Hustler HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/93665/hls/pl.m3u8
+#EXTINF:-1 group-title="XXX",Redlight HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/90254/hls/pl.m3u8
+#EXTINF:-1 group-title="XXX",Private TV HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/54375/hls/pl.m3u8
+#EXTINF:-1 group-title="XXX",Dorcel TV
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/92273/hls/pl.m3u8
+#EXTINF:-1 group-title="XXX",Vivid Red HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/91663/hls/pl.m3u8
+#EXTINF:-1 group-title="XXX",Eroxxx
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/54982/hls/pl.m3u8
+#EXTINF:-1 group-title="XXX",Penthouse Gold
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/95026/hls/pl.m3u8
+#EXTINF:-1 group-title="XXX",Penthouse Quickies
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/47354/hls/pl.m3u8
+#EXTINF:-1 group-title="XXX",Brazzers TV Europe
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/62847/hls/pl.m3u8
+#EXTINF:-1 group-title="XXX",XXL
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/26472/hls/pl.m3u8
+#EXTINF:-1 group-title="XXX",Blue Hustler
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/38940/hls/pl.m3u8
+#EXTINF:-1 group-title="XXX",Шалун ТВ
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/43882/hls/pl.m3u8
+#EXTINF:-1 group-title="XXX",Barely Legal TV
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/23879/hls/pl.m3u8
+#EXTINF:-1 group-title="XXX",Babes
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/37449/hls/pl.m3u8
+#EXTINF:-1 group-title="XXX",Red Lips
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/47722/hls/pl.m3u8
+#EXTINF:-1 group-title="XXX",Extasy TV UHD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/26382/hls/pl.m3u8
+#EXTINF:-1 group-title="XXX",Шелк
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/27993/hls/pl.m3u8
+#EXTINF:-1 group-title="XXX",CineMan ExExEx
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/61194/hls/pl.m3u8
+#EXTINF:-1 group-title="XXX",CineMan ExExEx2
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/29047/hls/pl.m3u8
+#EXTINF:-1 group-title="XXX",BCU Charm HD
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/62294/hls/pl.m3u8
+#EXTINF:-1 group-title="XXX",EroLuxe
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/93583/hls/pl.m3u8
+#EXTINF:-1 group-title="XXX",EroLuxe anal
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/93729/hls/pl.m3u8
+#EXTINF:-1 group-title="XXX",EroLuxe blonde
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/94724/hls/pl.m3u8
+#EXTINF:-1 group-title="XXX",EroLuxe blowjob
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/94956/hls/pl.m3u8
+#EXTINF:-1 group-title="XXX",EroLuxe cinema
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/94185/hls/pl.m3u8
+#EXTINF:-1 group-title="XXX",EroLuxe cosplay
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/94251/hls/pl.m3u8
+#EXTINF:-1 group-title="XXX",EroLuxe ebony
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/94693/hls/pl.m3u8
+#EXTINF:-1 group-title="XXX",EroLuxe gloryhole
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/95420/hls/pl.m3u8
+#EXTINF:-1 group-title="XXX",EroLuxe henati
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/94683/hls/pl.m3u8
+#EXTINF:-1 group-title="XXX",EroLuxe japanese
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/95284/hls/pl.m3u8
+#EXTINF:-1 group-title="XXX",EroLuxe lesbians
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/95720/hls/pl.m3u8
+#EXTINF:-1 group-title="XXX",EroLuxe massage
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/95620/hls/pl.m3u8
+#EXTINF:-1 group-title="XXX",EroLuxe milf
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/95793/hls/pl.m3u8
+#EXTINF:-1 group-title="XXX",EroLuxe orgy
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/95842/hls/pl.m3u8
+#EXTINF:-1 group-title="XXX",EroLuxe pregnant
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/95836/hls/pl.m3u8
+#EXTINF:-1 group-title="XXX",EroLuxe russian
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/95728/hls/pl.m3u8
+#EXTINF:-1 group-title="XXX",EroLuxe shemale
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/95823/hls/pl.m3u8
+#EXTINF:-1 group-title="XXX",EroLuxe solo
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/95298/hls/pl.m3u8
+#EXTINF:-1 group-title="XXX",EroLuxe stepfamily
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/95947/hls/pl.m3u8
+#EXTINF:-1 group-title="XXX",EroLuxe asian
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/96381/hls/pl.m3u8
+#EXTINF:-1 group-title="XXX",EroLuxe babysitter
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/95925/hls/pl.m3u8
+#EXTINF:-1 group-title="XXX",EroLuxe bbw
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/96388/hls/pl.m3u8
+#EXTINF:-1 group-title="XXX",EroLuxe bdsm
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/96295/hls/pl.m3u8
+#EXTINF:-1 group-title="XXX",EroLuxe bigcock
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/96048/hls/pl.m3u8
+#EXTINF:-1 group-title="XXX",EroLuxe brunette
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/96173/hls/pl.m3u8
+#EXTINF:-1 group-title="XXX",EroLuxe cheerleader
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/96934/hls/pl.m3u8
+#EXTINF:-1 group-title="XXX",EroLuxe creampie
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/96413/hls/pl.m3u8
+#EXTINF:-1 group-title="XXX",EroLuxe cuckold
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/96952/hls/pl.m3u8
+#EXTINF:-1 group-title="XXX",EroLuxe faketaxi
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/96297/hls/pl.m3u8
+#EXTINF:-1 group-title="XXX",EroLuxe fisting
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/96460/hls/pl.m3u8
+#EXTINF:-1 group-title="XXX",EroLuxe footfetish
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/97493/hls/pl.m3u8
+#EXTINF:-1 group-title="XXX",EroLuxe gangbang
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/97437/hls/pl.m3u8
+#EXTINF:-1 group-title="XXX",EroLuxe parody
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/97495/hls/pl.m3u8
+#EXTINF:-1 group-title="XXX",EroLuxe pov
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/97184/hls/pl.m3u8
+#EXTINF:-1 group-title="XXX",EroLuxe publicagent
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/97159/hls/pl.m3u8
+#EXTINF:-1 group-title="XXX",EroLuxe redheads
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/97242/hls/pl.m3u8
+#EXTINF:-1 group-title="XXX",EroLuxe schoolgirl
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/97523/hls/pl.m3u8
+#EXTINF:-1 group-title="XXX",EroLuxe 4k-1
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/98452/hls/pl.m3u8
+#EXTINF:-1 group-title="XXX",EroLuxe 4k-2
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/98462/hls/pl.m3u8
